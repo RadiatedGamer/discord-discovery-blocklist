@@ -1,0 +1,52 @@
+[Adblock Plus 2.0]
+! Title: Discord server discovery blocklist
+! Expires: 1 day
+! Supplemental full-page rules for Discord discovery sites.
+
+||dclist.gg^$document
+||dicomoa.com^$document
+||diconest.com^$document
+||dicopick.com^$document
+||dis.ad^$document
+||disboard.org^$document
+||disboost.com^$document
+||discadia.com^$document
+||discodus.com^$document
+||disco-hiroba.com^$document
+||discope.net^$document
+||discord.com/discover/servers^$document
+||discord.com/servers^$document
+||discord.directory^$document
+||discord.me^$document
+||discord.st^$document
+||discordbase.com^$document
+||discordbotlist.com/servers^$document
+||discordfy.com^$document
+||discordgate.com^$document
+||discordhome.com^$document
+||discordhub.com^$document
+||discordl.org^$document
+||discords.com^$document
+||discordservers.com^$document
+||discordservers.io^$document
+||discovercord.com^$document
+||discoverse.net/discord^$document
+||disdex.io^$document
+||disforge.com^$document
+||disnova.app^$document
+||disparty.com^$document
+||dissoku.net^$document
+||guildfinder.org^$document
+||gyeol-server.cloud^$document
+||joinlobbi.com^$document
+||kr.dicoall.com/ko/server^$document
+||kr.dicoall.com/ko/servers^$document
+||kr.dicoall.com/server^$document
+||kr.dicoall.com/servers^$document
+||myserver.gg^$document
+||serverdrop.gg^$document
+||serverhunt.net^$document
+||top.gg/discord/servers^$document
+||top.gg/servers^$document
+||topguilds.net^$document
+||unfocused.org^$document
